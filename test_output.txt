@@ -1,0 +1,14 @@
+WEEK 03 EXECUTION VERIFICATION
+Command: python analysis.py
+
+Orders: 36
+Dates: 12
+Categories: 3
+Regions: 2
+Total revenue: ₹513,340
+Total units: 137
+Average order value: ₹14,259.44
+Four required charts generated successfully.
+report.md generated successfully.
+
+Validation: PASS — requirements for row count, dates, categories and regions met.

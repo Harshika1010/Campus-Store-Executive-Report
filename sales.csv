@@ -1,0 +1,37 @@
+order_id,order_date,category,region,quantity,unit_price_inr
+O001,2026-12-01,Technology,North,2,12500
+O002,2026-12-01,Furniture,South,1,8200
+O003,2026-12-01,Office Supplies,North,5,450
+O004,2026-12-02,Technology,South,1,18900
+O005,2026-12-02,Furniture,North,2,6400
+O006,2026-12-02,Office Supplies,South,8,220
+O007,2026-12-03,Technology,North,3,7600
+O008,2026-12-03,Furniture,South,1,11500
+O009,2026-12-03,Office Supplies,North,6,350
+O010,2026-12-04,Technology,South,2,14200
+O011,2026-12-04,Furniture,North,3,5100
+O012,2026-12-04,Office Supplies,South,10,180
+O013,2026-12-05,Technology,North,1,22500
+O014,2026-12-05,Furniture,South,2,7300
+O015,2026-12-05,Office Supplies,North,7,275
+O016,2026-12-06,Technology,South,2,9800
+O017,2026-12-06,Furniture,North,1,13400
+O018,2026-12-06,Office Supplies,South,9,160
+O019,2026-12-07,Technology,North,2,15700
+O020,2026-12-07,Furniture,South,2,5900
+O021,2026-12-07,Office Supplies,North,4,520
+O022,2026-12-08,Technology,South,1,24800
+O023,2026-12-08,Furniture,North,2,9100
+O024,2026-12-08,Office Supplies,South,12,140
+O025,2026-12-09,Technology,North,3,11200
+O026,2026-12-09,Furniture,South,1,15800
+O027,2026-12-09,Office Supplies,North,5,390
+O028,2026-12-10,Technology,South,2,17600
+O029,2026-12-10,Furniture,North,3,6800
+O030,2026-12-10,Office Supplies,South,11,195
+O031,2026-12-11,Technology,North,1,20900
+O032,2026-12-11,Furniture,South,2,10400
+O033,2026-12-11,Office Supplies,North,8,240
+O034,2026-12-12,Technology,South,2,13200
+O035,2026-12-12,Furniture,North,1,17200
+O036,2026-12-12,Office Supplies,South,9,310
